@@ -41,7 +41,7 @@ export default function Layout({ children }) {
             <div className="brand-box">hs.</div>
             <div className="brand-text">
               <strong>{profile.name}</strong>
-              <span>SECURITY &amp; ENGINEERING</span>
+              <span>SECURITY ENGINEER</span>
             </div>
           </NavLink>
 

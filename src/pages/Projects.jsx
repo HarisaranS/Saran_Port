@@ -13,7 +13,6 @@ export default function Projects() {
 
   return (
     <>
-      <div className="index-bar"><span>INDEPENDENT THINKING. PRACTICAL SECURITY.</span><span>INDEX / 01</span></div>
       <section className="orbit-head">
         <div>
           <div className="hero-kicker">SELECTED WORK / SECURITY ENGINEERING</div>

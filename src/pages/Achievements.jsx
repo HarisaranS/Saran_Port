@@ -9,7 +9,6 @@ const certificateImages = { pt1: pt1Certificate, nde: ndeCertificate, apiseccp: 
 export default function Achievements() {
   return (
     <>
-      <div className="index-bar"><span>INDEPENDENT THINKING. PRACTICAL SECURITY.</span><span>INDEX / 02</span></div>
       <section className="orbit-head">
         <div>
           <div className="hero-kicker">THE LEARNING NEVER STOPS</div>

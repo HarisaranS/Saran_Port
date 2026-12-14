@@ -9,7 +9,6 @@ const platforms = [
 export default function Writeups() {
   return (
     <>
-      <div className="index-bar"><span>INDEPENDENT THINKING. PRACTICAL SECURITY.</span><span>INDEX / 05</span></div>
       <section className="orbit-head">
         <div>
           <div className="hero-kicker">THE RESEARCH JOURNAL</div>

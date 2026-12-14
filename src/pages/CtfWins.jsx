@@ -6,7 +6,6 @@ const firstPlaces = ctfWins.filter((item) => /^1st/i.test(item.rank)).length;
 export default function CtfWins() {
   return (
     <>
-      <div className="index-bar"><span>INDEPENDENT THINKING. PRACTICAL SECURITY.</span><span>INDEX / 03</span></div>
       <section className="orbit-head awards-head">
         <div>
           <div className="hero-kicker">CAPTURE THE FLAG / COMPETITION RECORD</div>
