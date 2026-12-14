@@ -7,6 +7,18 @@ import { projects, ctfWins, certifications } from '../data/portfolioData';
 
 const visuals = { aegis: aegisPreview, sn1p3rnetx: sniperPreview, forensics: forensicsPreview, academy: academyPreview };
 
+function movePreview(event) {
+  if (event.pointerType === 'touch' || !window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) return;
+  const preview = event.currentTarget;
+  const bounds = preview.getBoundingClientRect();
+  const x = (event.clientX - bounds.left) / bounds.width;
+  const y = (event.clientY - bounds.top) / bounds.height;
+  preview.style.setProperty('--preview-x', `${x * 100}%`);
+  preview.style.setProperty('--preview-y', `${y * 100}%`);
+  preview.style.setProperty('--preview-tilt-x', `${(0.5 - y) * 10}deg`);
+  preview.style.setProperty('--preview-tilt-y', `${(x - 0.5) * 12}deg`);
+}
+
 export default function Projects() {
   const [filter, setFilter] = useState('all');
   const filtered = filter === 'all' ? projects : projects.filter((item) => item.category === filter);
@@ -42,7 +54,7 @@ export default function Projects() {
           const featured = idx === 0;
           return (
             <article className={`project-tile project-tile--${project.artwork} ${featured ? 'featured' : ''}`} key={project.title}>
-              <div className={`project-visual project-visual--${project.artwork}`}>
+              <div className={`project-visual project-visual--${project.artwork}`} onPointerMove={movePreview}>
                 <span>{String(idx + 1).padStart(2, '0')}</span>
                 <div className="project-preview-window">
                   <div className="project-window-chrome"><i aria-hidden="true">•••</i><small>{project.title.toLowerCase().replaceAll(' ', '-')}</small></div>
