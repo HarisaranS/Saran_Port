@@ -191,11 +191,26 @@ export const certifications = [
     link: 'https://drive.google.com/file/d/14wrU8j7K1Bzt_i7SC35SFVU4VseI22fV/view?usp=sharing',
   },
   {
-    name: 'CompTIA Security+ (SY0-701) Certification',
+    name: 'CompTIA Security+ (SY0-701) Training + Lab',
     issuer: 'Udemy',
     focus: 'Security fundamentals',
+    artwork: 'securityPlusTraining',
     year: '2025',
     link: 'https://drive.google.com/file/d/1YE4p_MsYZG2xjqPX4CTX51Fhl_ZxDFGR/view?usp=sharing',
+  },
+  {
+    name: 'Jr Penetration Tester Learning Path',
+    issuer: 'TryHackMe',
+    focus: 'Offensive security',
+    artwork: 'jrPenetrationTester',
+    year: '2026',
+  },
+  {
+    name: 'Blue Team Junior Analyst',
+    issuer: 'Security Blue Team',
+    focus: 'Defensive security',
+    artwork: 'blueTeamJuniorAnalyst',
+    year: '2025',
   },
 ];
 

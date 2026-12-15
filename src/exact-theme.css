@@ -120,6 +120,7 @@ img { display: block; max-width: 100%; }
 .orbit-head h1 { font-size: clamp(51px, 8vw, 112px); font-weight: 500; letter-spacing: -.075em; line-height: .93; margin-top: 23px; }
 .orbit-head h1 .serif-italic { display: inline-block; }
 .orbit-badge { align-items: center; color: var(--accent); display: flex; font: italic 46px Georgia, serif; height: 320px; justify-content: center; margin: 0 10px 0 0; position: relative; width: 320px; }
+.projects-orbit, .awards-orbit { font-size: 42px; height: 288px; width: 288px; }
 .orbit-badge svg { height: 100%; inset: 0; overflow: visible; position: absolute; stroke: #a7b8ff80; stroke-width: 1; width: 100%; }
 .orbit-badge svg circle:not(.orbit-point), .orbit-badge svg ellipse { fill: none; }
 .orbit-badge svg path { fill: none; stroke: #a7b8ff55; }

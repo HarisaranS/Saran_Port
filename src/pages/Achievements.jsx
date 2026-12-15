@@ -2,9 +2,19 @@ import { certifications } from '../data/portfolioData';
 import pt1Certificate from '../assets/cert-pt1.png';
 import ndeCertificate from '../assets/cert-nde.png';
 import apisecCertificate from '../assets/cert-apiseccp.png';
+import jrPenetrationTesterCertificate from '../assets/cert-jr-penetration-tester.png';
+import blueTeamJuniorAnalystCertificate from '../assets/cert-blue-team-junior-analyst.png';
+import securityPlusTrainingCertificate from '../assets/cert-security-plus-training.png';
 
 const tracks = ['Application security', 'Offensive & defensive operations'];
-const certificateImages = { pt1: pt1Certificate, nde: ndeCertificate, apiseccp: apisecCertificate };
+const certificateImages = {
+  pt1: pt1Certificate,
+  nde: ndeCertificate,
+  apiseccp: apisecCertificate,
+  jrPenetrationTester: jrPenetrationTesterCertificate,
+  blueTeamJuniorAnalyst: blueTeamJuniorAnalystCertificate,
+  securityPlusTraining: securityPlusTrainingCertificate,
+};
 
 export default function Achievements() {
   return (
@@ -27,7 +37,7 @@ export default function Achievements() {
         </div>
       </section>
       <div className="sub-stats-row">
-        <p>A growing collection of hands-on certifications. Each one represents time spent learning, breaking things, and understanding how to build them better.</p>
+        <p>A growing collection of hands-on certifications and training. Each one represents time spent learning, breaking things, and understanding how to build them better.</p>
         <div className="credential-count"><b>{String(certifications.length).padStart(2, '0')}</b><span>featured<br />credentials</span><span>{tracks[0]}<br />{tracks[1]}</span></div>
       </div>
       <div className="filter-row"><span className="filter-count">EXPLORE THE COLLECTION</span><span className="filter-count">Select a certificate to view</span></div>
@@ -42,7 +52,7 @@ export default function Achievements() {
               <small>{cert.focus}</small>
               <h2>{cert.name}</h2>
               <p>{cert.issuer}</p>
-              <a href={cert.link} target="_blank" rel="noreferrer"><i>View certificate ↗</i></a>
+              <a href={cert.link ?? certificateImages[cert.artwork]} target="_blank" rel="noreferrer"><i>View certificate ↗</i></a>
             </div>
           </article>
         ))}

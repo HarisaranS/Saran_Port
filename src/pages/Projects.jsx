@@ -30,7 +30,7 @@ export default function Projects() {
           <div className="hero-kicker">SELECTED WORK / SECURITY ENGINEERING</div>
           <h1>Ideas into<br /><span className="serif-italic">infrastructure.</span></h1>
         </div>
-        <div className="orbit-badge" aria-hidden="true"><svg viewBox="0 0 320 320"><circle cx="160" cy="160" r="125"/><circle cx="160" cy="160" r="92"/><ellipse cx="160" cy="160" rx="48" ry="125" transform="rotate(35 160 160)"/><ellipse cx="160" cy="160" rx="48" ry="125" transform="rotate(-35 160 160)"/><path d="M0 160H320M160 0V320"/><circle className="orbit-point" cx="259" cy="84" r="12"/></svg><span>01</span><small>CURIOSITY — CAPABILITY</small></div>
+        <div className="orbit-badge projects-orbit" aria-hidden="true"><svg viewBox="0 0 320 320"><circle cx="160" cy="160" r="125"/><circle cx="160" cy="160" r="92"/><ellipse cx="160" cy="160" rx="48" ry="125" transform="rotate(35 160 160)"/><ellipse cx="160" cy="160" rx="48" ry="125" transform="rotate(-35 160 160)"/><path d="M0 160H320M160 0V320"/><circle className="orbit-point" cx="259" cy="84" r="12"/></svg><span>01</span><small>CURIOSITY — CAPABILITY</small></div>
       </section>
       <div className="sub-stats-row">
         <p>Tools, platforms, and experiments built at the intersection of security and software. Designed to solve problems beyond the lab.</p>
